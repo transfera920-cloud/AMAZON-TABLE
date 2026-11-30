@@ -9,6 +9,7 @@ import { AdminLoginModal } from './components/AdminLoginModal';
 import { TripSelectorModal } from './components/TripSelectorModal';
 import { MemberLoginModal } from './components/MemberLoginModal';
 import { CreateTripModal } from './components/CreateTripModal';
+import { InAppBrowserBanner } from './components/InAppBrowserBanner';
 import { apiPath } from './utils/apiBase';
 import { 
   ShieldCheck, 
@@ -464,6 +465,9 @@ export default function App() {
   return (
     <div className="min-h-screen bg-[#0b0f17] text-slate-100 flex flex-col font-sans selection:bg-emerald-500 selection:text-white w-full max-w-full overflow-x-hidden">
       
+      {/* 手機 App 內建瀏覽器（LINE 等）提示改用 Chrome 開啟 */}
+      <InAppBrowserBanner />
+
       {/* Top Navigation Bar */}
       <Header
         plan={plan}
